@@ -44,8 +44,8 @@ MERN-dashboard/
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/RAJBARASARA/MERN-Dashboard
-cd MERN-Dashboard
+git clone https://github.com/RAJBARASARA/mern-sales-dashboard
+cd mern-sales-dashboard
 ```
 
 ### 2. **Setup the server**:
